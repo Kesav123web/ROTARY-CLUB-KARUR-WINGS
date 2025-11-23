@@ -1,0 +1,211 @@
+body
+{
+	cursor: pointer;
+}
+.rotary1
+{
+	height: 85px;
+	width: 101%;
+	background: url(https://static.vecteezy.com/system/resources/previews/010/705/525/non_2x/colorful-template-banner-and-background-with-blue-and-white-color-gradient-color-vector.jpg);
+	margin-top: -6px;
+	margin-left: -10px;
+	box-shadow: 0px 2px 0px 0px gray;
+	display: flex;
+	cursor: pointer;
+	position: stiky;
+}
+.rot1 img
+{
+	height: 70px;
+	width: 180px;
+	margin-left: 80px;
+	/*
+	margin-top: -10px;*/
+	background-color: transparent;
+}
+.rot2 h6
+{
+	font-size: 20px;
+	margin-top: 25px;
+}
+.rot2
+{
+	margin-left: 23%;
+	display: flex;
+}
+.rot2 img
+{
+	height: 80px;
+	margin-left: 10px;
+	margin-top: -0px;
+}
+.rot3 
+{
+	margin-left: 20%;
+	margin-top: 20px;
+	cursor: pointer;
+}
+.rot3 button
+{
+	height: 40px;
+	width: 180px;
+	font-size: 20px;
+	border-radius: 20px 0 20px 0;
+	border: 3px solid blue;
+	background-color: skyblue;
+	cursor: pointer;
+}
+.rot3 :hover
+{
+	color: yellow;
+}
+.rotary2
+{
+	height: 100px;
+	width: 100%;
+	margin-top: -20px;
+}
+.rota1 
+{
+	margin-left: 38%;
+}
+.rota1 h5
+{
+	margin-left: 12%;
+}
+
+.rotary3
+{
+	height: 20px;
+	width: 101%;
+	margin-left: -10px;
+	margin-top: 20px;
+	border: 1px solid skyblue;
+	display: flex;
+}
+.ro1
+{
+	height: 50px;
+	width: 101% ;
+	margin-left: -1%;
+	margin-top: -10px;
+	background-color: skyblue;
+	align-items: center;
+}
+.ro1 button
+{
+	height: 40px;
+	width: 120px;
+	margin-top: 5px;
+	margin-left: 60px;
+	font-size: 15px;
+	color: white;
+	background-color: skyblue;
+	border: 1px solid skyblue;
+	border-radius: 10px;
+	align-items: center;
+	cursor: pointer;
+}
+a
+{
+	text-decoration: none;
+}
+.ro1 :hover
+{
+
+}
+.rotary4
+{
+	height: 750px;
+	width: 100%;
+	align-items: center;
+	text-align: center;
+	display: flex;
+}
+.rc1 h3
+{
+	margin-left: 20%;
+	margin-top: 40%;
+	color: blue;
+}
+.rc1 h5
+{
+	margin-left:10%;
+}
+.rc1  :hover
+{
+	color: #1db9ff;
+}
+.rc1 img
+{	
+	height: 380px;
+	margin-left:5%;
+	margin-top: -5%;
+}
+.rc2 h2
+{
+	margin-top: 5%;
+	margin-left: 30px;
+	color: blue;
+}
+.rc2 h3
+{
+	margin-left: 30px;
+	color: red;
+}
+.rc2
+{
+	height: 600px;
+	width: 550px;
+  border: 2px solid #1db9ff;
+  text-align: center;
+  align-items: center;
+  margin-left: 15%;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+.rc3 
+{
+   margin-top: -7%;
+}
+.rc3 img
+{
+margin-top: -70%;
+margin-left: 30%;
+}
+
+.rc3 h4
+{
+	margin-top: 30px;
+	margin-left: 120px;
+}
+.rc3 :hover
+{
+	color: #1db9ff;
+}
+.rc4
+{
+	margin-top: 20%;
+	margin-left: -18%;
+	border: 2px solid #1db9ff;
+	border-radius: 10px;
+}
+.rc4 :hover
+{
+  height: 150px;
+}
+@media (max-width:1440px)
+{
+	.rot2
+	{
+		margin-left: 10%;
+	}
+	.ro1 button
+	{
+		margin-left: 40px;
+	}
+	.rc2
+	{
+		margin-left: 1%;
+	}
+}
